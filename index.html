@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wassim</title>
+  <meta name="description" content="Wassim: first-year CS student. Python, small tools, and the occasional game.">
+  <meta name="theme-color" content="#f2ede3">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="paper" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"><span class="cursor-label">view</span></div>
+
+  <!-- Floating preview that follows the mouse over the project list -->
+  <div class="preview" aria-hidden="true"><div class="preview-inner"></div></div>
+
+  <header class="top">
+    <a href="#" class="mark">w<span>®</span></a>
+    <nav class="menu" id="menu">
+      <a href="#work" class="roll"><span data-text="Work">Work</span></a>
+      <a href="#about" class="roll"><span data-text="About">About</span></a>
+      <a href="#contact" class="roll"><span data-text="Contact">Contact</span></a>
+    </nav>
+    <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu">menu</button>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <p class="hero-meta">
+        <span class="dot"></span> open to summer internships · [Your City]
+      </p>
+
+      <h1 class="headline" aria-label="Wassim codes">
+        <span class="line"><span class="word" data-letters>Wassim</span></span>
+        <span class="line indent"><em class="word" data-letters>codes.</em><span class="asterisk" aria-hidden="true">✺</span></span>
+      </h1>
+
+      <p class="intro">
+        First-year computer science student. I write
+        <mark>Python</mark>, build <mark>small tools</mark> I actually use, and
+        occasionally a game when I should be studying.
+      </p>
+
+
+      <!-- Spinning badge -->
+      <a href="#contact" class="badge" aria-label="Get in touch">
+        <svg viewBox="0 0 120 120" aria-hidden="true">
+          <defs><path id="circle" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs>
+          <text><textPath href="#circle">say hi · say hi · say hi · say hi · </textPath></text>
+        </svg>
+        <span class="badge-arrow">↘</span>
+      </a>
+
+      <!-- Draggable stickers: grab them and move them around -->
+      <div class="stickers" aria-hidden="true">
+        <span class="sticker s1" style="--x:68%; --y:14%; --r:-8deg">python!</span>
+        <span class="sticker s2" style="--x:80%; --y:48%; --r:12deg">★ hire me?</span>
+        <span class="sticker s3" style="--x:58%; --y:66%; --r:-4deg">print("hi")</span>
+        <span class="sticker s4 round" style="--x:88%; --y:22%; --r:0deg">1st<br>year</span>
+      </div>
+      <p class="drag-hint" aria-hidden="true">← you can drag those</p>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="ticker" aria-label="Skills: Python, Git, HTML and CSS, SQL, Linux, JavaScript, Pandas, Flask">
+      <div class="ticker-track" aria-hidden="true">
+        <span>Python</span><i>✶</i><span class="outline">Git</span><i>✶</i><span>HTML/CSS</span><i>✶</i><span class="outline">SQL</span><i>✶</i><span>Linux</span><i>✶</i><span class="outline">JavaScript</span><i>✶</i><span>Pandas</span><i>✶</i><span class="outline">Flask</span><i>✶</i>
+      </div>
+    </div>
+
+    <!-- WORK -->
+    <section id="work" class="work">
+      <div class="section-head">
+        <h2 class="reveal-lines">Things I've made</h2>
+        <p class="aside">mostly for fun, some for class</p>
+      </div>
+
+      <ul class="projects">
+        <li class="project" data-color="#ff5a1f" data-label="snake.py">
+          <a href="#">
+            <span class="p-year">2026</span>
+            <span class="p-title">Snake, but worse</span>
+            <span class="p-tags">Python · Pygame</span>
+            <span class="p-arrow">↗</span>
+          </a>
+          <p class="p-desc">My first real game. Learned about game loops, collision checks, and why you save high scores to a file and not a variable.</p>
+        </li>
+        <li class="project" data-color="#ffd23f" data-label="budget.csv">
+          <a href="#">
+            <span class="p-year">2026</span>
+            <span class="p-title">Where did my money go</span>
+            <span class="p-tags">Python · CSV · CLI</span>
+            <span class="p-arrow">↗</span>
+          </a>
+          <p class="p-desc">A command-line budget tracker. You type what you spent, it tells you how bad the month was, split by category.</p>
+        </li>
+        <li class="project" data-color="#3d5afe" data-label="weather()">
+          <a href="#">
+            <span class="p-year">2026</span>
+            <span class="p-title">Is it going to rain</span>
+            <span class="p-tags">Python · API · Matplotlib</span>
+            <span class="p-arrow">↗</span>
+          </a>
+          <p class="p-desc">Pulls a week of forecast data from a free weather API and plots it. First time working with JSON from the internet.</p>
+        </li>
+        <li class="project" data-color="#141210" data-label="index.html">
+          <a href="#">
+            <span class="p-year">2026</span>
+            <span class="p-title">This website</span>
+            <span class="p-tags">HTML · CSS · JS</span>
+            <span class="p-arrow">↗</span>
+          </a>
+          <p class="p-desc">No frameworks. The stickers are draggable, the list follows your cursor, and it still works on a phone.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about">
+      <div class="about-main">
+        <h2 class="reveal-lines">A bit about me</h2>
+        <p class="big-text reveal-lines">I got into programming by trying to automate a boring spreadsheet in high school. It took a week and saved about ten minutes. I was hooked anyway.</p>
+        <p class="reveal">Right now I'm in my first year of a CS degree at [University]. I'm most comfortable in Python and I'm slowly getting better at the web side of things. I like projects that are small enough to finish.</p>
+      </div>
+
+      <aside class="now reveal">
+        <h3>Currently</h3>
+        <dl>
+          <dt>learning</dt><dd>data structures (send help)</dd>
+          <dt>building</dt><dd>a Discord bot for my flat</dd>
+          <dt>reading</dt><dd>[a book you're reading]</dd>
+          <dt>listening</dt><dd>[an album on repeat]</dd>
+        </dl>
+      </aside>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+      <p class="contact-kicker reveal">Got an internship, a hackathon team, or just want to chat?</p>
+      <a href="mailto:meskiouiwass@icloud.com" class="email" data-letters>meskiouiwass@icloud.com</a>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span>made by hand, © <span id="year"></span></span>
+    <span>local time <span id="clock">--:--</span></span>
+    <a href="#" class="to-top">back to top ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
